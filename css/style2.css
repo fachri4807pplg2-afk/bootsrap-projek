@@ -1,0 +1,60 @@
+/* Hero Section */
+.hero {
+    background: url('https://www.nasa.gov/sites/default/files/styles/full_width_feature/public/thumbnails/image/stsci-01h8zspwcx2g6xwyy5zzpj7ew3.jpg') no-repeat center center/cover;
+    height: 300px;
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+/* Button Custom */
+.btn-custom {
+    background-color: #ff4d4d;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn-custom:hover {
+    background-color: #cc0000;
+    color: white;
+}
+
+/* Team Cards */
+.team-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    overflow: hidden;
+    border-radius: 0.5rem;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.team-card img {
+    height: 350px;
+    width: 100%;
+    object-fit: cover;
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+}
+
+.team-card .card-body {
+    background: #fff;
+    padding: 1.2rem;
+}
+
+/* Service Section */
+.service-section img {
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.service-section img:hover {
+    transform: scale(1.05);
+}
